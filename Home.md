@@ -17,3 +17,25 @@ Breaking a system down into Vertical Slices is just as much art as it is science
 
 The primary objective of Vertical Slicing to break up work into features and functionality into more bite sized pieces of work, for an Agile Software development to go execute.
 
+
+#### Vertical Slice of System Layers
+
+There are typically common areas of a system Such as:
+
+* User Interace
+* API Layer
+* Data Store
+
+Also within each of those layers there are additional layers, for instance in any given API Call, there will be typically be:
+* Resource - Name of a Data Entity that 
+* Endpoint - A public available function to perform an action, typically using an REST verbs those are GET, POST, PUT, PATCH, DELETE etc. 
+* Request - An object to contain details of the data details required to perform an operation, using terms from CQRS these are typically Query or Command objects.
+* Response - Format of the data to return 
+* Mapping - Code to transform Request and Response objects to and from their Data Representations
+* Validator - Code to perform data validation
+* Handler - a class to conduct the business logic as required
+* Unit Of Work - a data repository to layer to interact of the Database
+* Logging - Event and Audit logging capabilities
+* Database - Store all data
+* Caching - A caching layer to store popular or widely used data.
+* 
