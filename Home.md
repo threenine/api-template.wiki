@@ -15,4 +15,5 @@ The Work items have just enough scope and functionality, plus just enough covera
 
 Breaking a system down into Vertical Slices is just as much art as it is science, to determine what is enough, or is too much.  This is also often a factor of a software development teams output.
 
+The primary objective of Vertical Slicing to break up work into features and functionality into more bite sized pieces of work, for an Agile Software development to go execute.
 
